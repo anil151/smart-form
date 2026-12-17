@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Smart Agriculture",
+    "slug": "smart-agriculture-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "smartagro",
+    "android": {
+      "package": "com.smartagro.assistant",
+      "permissions": ["CAMERA", "READ_MEDIA_IMAGES"]
+    },
+    "plugins": ["expo-image-picker"]
+  }
+}

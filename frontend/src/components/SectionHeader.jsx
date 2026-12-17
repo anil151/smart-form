@@ -1,0 +1,1 @@
+export default function SectionHeader({ eyebrow, title, action }) { return <div className="mb-5 flex items-end justify-between gap-3"><div><p className="eyebrow mb-1">{eyebrow}</p><h2 className="text-lg font-bold text-ink">{title}</h2></div>{action}</div>; }
